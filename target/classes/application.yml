@@ -1,0 +1,16 @@
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/big_event?useSSL=false&serverTimezone=UTC
+    username: root
+    password: MyNewPassword123!
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  mybatis:
+    configuration:
+      map-underscore-to-camel-case: true  #开启驼峰命名和下划线命名的自动转换
+    mapper-locations: classpath:mapper/*.xml
+
+    type-aliases-package: org.apache.maven.archetypes.pojo
+
+
+
